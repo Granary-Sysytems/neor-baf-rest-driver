@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.venv/
+.env
+.DS_Store
+artifacts/*.jpg
+artifacts/*.jpeg
+artifacts/*.png
+artifacts/win-sdk-inspect/
+!artifacts/.gitkeep
+*.log
+.tsx-cache/
+__pycache__/
+*.pyc
+
+# 1C / Windows secrets and bulky SDK (do not commit)
+**/ib-pwd.txt
+**/*password*
+windows-sdk/
+WIN_SDK/
+*.epf
